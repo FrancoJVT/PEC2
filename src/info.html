@@ -1,0 +1,143 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <title>Más info - Jornadas de Artesanía</title>
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
+  </head>
+
+  <body>
+
+    <!-- HEADER -->
+    <include src="./header.html"></include>
+
+    <!-- MAIN -->
+    <main class="info">
+
+      <!-- TITLE -->
+      <section class="info__header">
+        <h1 class="info__title">Información práctica</h1>
+        <p class="info__subtitle">
+          Todo lo que necesitas saber para asistir a las jornadas
+        </p>
+      </section>
+
+      <!-- BOOTSTRAP CARDS SECTION -->
+      <section class="info__cards container py-4">
+
+        <div class="row g-4">
+
+          <!-- UBICACÓN -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card info__card h-100">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fa-solid fa-location-dot"></i> Ubicación
+                </h5>
+                <p class="card-text">
+                  Centro Cultural de la Ciudad<br />
+                  Plaza Mayor, 1
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- COMO LLEGAR -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card info__card h-100">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fa-solid fa-route"></i> Cómo llegar
+                </h5>
+                <p class="card-text">
+                  Metro línea 2<br />
+                  Autobuses: 12, 45, 78
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- PARKING -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card info__card h-100">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fa-solid fa-square-parking"></i> Parking
+                </h5>
+                <p class="card-text">
+                  Parking público a 200m<br />
+                  Tarifas reducidas durante el evento
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- HORARIOS -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="card info__card h-100">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="fa-solid fa-clock"></i> Horario
+                </h5>
+                <p class="card-text">
+                  09:00 - 20:00<br />
+                  Sábado y domingo
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT FORM -->
+      <section class="info__contact container py-5">
+
+        <h2 class="info__contact-title text-center mb-4">
+          Contacto
+        </h2>
+
+        <form class="info__form" id="contactForm">
+
+          <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input type="text" class="form-control" required />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" required />
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Mensaje</label>
+            <textarea class="form-control" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            Enviar
+          </button>
+
+        </form>
+
+        <!-- MENSAJE-->
+        <p class="info__message" id="formMessage"></p>
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <include src="./footer.html"></include>
+
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

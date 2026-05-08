@@ -4,33 +4,55 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
+
     <link rel="stylesheet" type="text/css" href="./assets/styles/main.scss" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
     <!-- do not remove this line! -->
-    <title>UOC Boilerplate</title>
+    <title>Jornadas de Artesanía</title>
+    <link rel="icon" type="image/png" href="./assets/images/logo.png">
   </head>
+
   <body>
-    <div class="uoc-container">
-      <picture>
-        <source
-          srcset="./assets/images/logo.png?as=webp&width=350"
-          type="image/webp"
-        />
+
+    <!--Header-->
+    <include src="./header.html"></include>
+
+    <!-- MAIN POSTER -->
+    <main class="home">
+
+      <!-- HERO -->
+      <section class="home__hero">
         <img
-          src="./assets/images/logo.png?width=350"
-          alt="Universitat Oberta de Catalunya"
-          class="uoc-logo"
+          src="./assets/images/hero.jpg"
+          alt="Imagen jornadas artesanía"
+          class="home__image"
         />
-      </picture>
-      <h1 class="uoc-title">Hello, UOC!</h1>
-      <p>
-        This is a starter template for the Advanced HTML and CSS Tools courses
-        from the Master's Program in Multimedia Applications and the Master's
-        Program in Web App and Website Development at the Universitat Oberta de
-        Catalunya.
-      </p>
-    </div>
-    <include src="./views/footer.html"></include>
+      </section>
+
+      <!-- TEXT POSTER -->
+      <section class="home__intro">
+
+        <h1 class="home__title">
+          Jornadas de Artesanía
+        </h1>
+
+        <h3 class="home__subtitle">
+          Descubre técnicas tradicionales, talleres creativos y encuentros con expertos del mundo artesanal.
+        </h3>
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <include src="./footer.html"></include>
+    </footer>
+
     <script type="module" src="./assets/scripts/main.js"></script>
-    <!-- do not remove this line! -->
   </body>
 </html>

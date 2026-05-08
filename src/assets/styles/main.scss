@@ -3,6 +3,14 @@
  * Do not include SCSS code in this file.
  */
 
+@use "variables";
+@use "base/reset";
+@use "base/base";
+@use "pages/home";
+@use "pages/ponentes";
+@use "pages/articulo";
+@use "pages/info";
+
 /**
  * Import dependencies
  */
@@ -12,8 +20,8 @@
  * Import layouts
  * It's a best practice to use a different partial for each page
  */
-
-@use "layouts/home";
+@use "layout/header";
+@use "layout/footer";
 
 /**
  * Do NOT include anything else in this file!

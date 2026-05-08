@@ -1,0 +1,12 @@
+{
+  "extends": "stylelint-config-standard-scss",
+  "plugins": ["stylelint-scss"],
+  "rules": {
+    "selector-class-pattern": "^[a-z]+(-[a-z]+)*(__[a-z]+)?(--[a-z]+)?$",
+    "color-hex-length": "short",
+    "declaration-block-no-duplicate-properties": true,
+    "no-descending-specificity": null,
+    "selector-max-id": 0,
+    "scss/at-rule-no-unknown": true
+  }
+}

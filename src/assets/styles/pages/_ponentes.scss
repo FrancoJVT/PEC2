@@ -1,0 +1,79 @@
+@use "../variables";
+
+/* SPEAKERS BASE (mobile first) */
+
+.speakers {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+
+  &__header {
+    text-align: center;
+  }
+
+  &__title {
+    font-family: variables.$font-family-serif;
+    font-size: 2rem;
+    margin: 0;
+  }
+
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  &__card {
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+    padding: 1rem;
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow:
+      0 4px 6px -1px rgb(0 0 0 / 10%),
+      0 2px 4px -1px rgb(0 0 0 / 6%);
+  }
+
+  &__image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  &__name {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  &__description {
+    font-size: 0.95rem;
+    opacity: 0.8;
+  }
+}
+
+/* DESKTOP FLEX 3x3 */
+
+@media (min-width: variables.$mq-min-width) {
+  .speakers {
+    &__grid {
+      flex-flow: row wrap;
+      justify-content: center;
+      align-items: stretch;
+    }
+
+    &__card {
+      width: calc(33.333% - 2rem);
+      max-width: none;
+      margin: 1rem;
+    }
+
+    &__title {
+      font-size: 2.5rem;
+    }
+  }
+}

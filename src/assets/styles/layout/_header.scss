@@ -1,0 +1,46 @@
+@use "../variables";
+
+.header {
+  padding: 0.5rem;
+  background-color: variables.$uoc-corporate;
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  &__logo {
+    max-width: 140px;
+    height: auto;
+    margin-left: 100px;
+  }
+
+  &__nav {
+    &-list {
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+    }
+
+    &-link {
+      font-weight: 600;
+      font-size: 1.9rem;
+      text-decoration: none;
+      color: rgb(56 56 56);
+      margin-right: 100px;
+    }
+  }
+}
+
+/* HEADER RESPONSIVE */
+
+@media (min-width: variables.$mq-min-width) {
+  .header {
+    &__container {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+}
